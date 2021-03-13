@@ -28,7 +28,7 @@ Number of patterns per domain:
 
 ## Slot Stats (7.03.2021)
 
-Number of sentences with slots (per domain):
+Number slots values (in any type of slot) per domain:
 | domain | en | es | pl |
 | :---------- | --- | --- | ---: |
 | airconditioner | 22 | 18 | 15 |
