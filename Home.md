@@ -1,6 +1,5 @@
 ## Pattern Stats (7.03.2021)
-Pattern is utterance where slot value is not filled, for example:
-`call PHONE.SLOT.PHONE_NUMBER`
+Pattern is utterance where slot value is not filled, for example `call PHONE.SLOT.PHONE_NUMBER`
 
 Number of patterns per domain:
 | domain | en | es | pl |
