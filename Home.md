@@ -1,5 +1,8 @@
 ## Pattern Stats (7.03.2021)
+Pattern is utterance where slot value is not filled, for example:
+`call PHONE.SLOT.PHONE_NUMBER`
 
+Number of patterns per domain:
 | domain | en | es | pl |
 | :---------- | --- | --- | ---: |
 | airconditioner | 89 | 128 | 158 |
@@ -26,6 +29,7 @@
 
 ## Slot Stats (7.03.2021)
 
+Number of sentences with slots (per domain):
 | domain | en | es | pl |
 | :---------- | --- | --- | ---: |
 | airconditioner | 22 | 18 | 15 |
