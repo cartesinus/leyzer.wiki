@@ -1,4 +1,4 @@
-## Pattern Stats (7.03.2021)
+## Pattern Stats (21.03.2021)
 Pattern is utterance where slot value is not filled, for example `call PHONE.SLOT.PHONE_NUMBER`
 
 Number of patterns per domain:
@@ -26,7 +26,7 @@ Number of patterns per domain:
 | youtube | 124 | 146 | 666 |
 | _sum_ | _4212_ | _4511_ | _9588_ |
 
-## Slot Stats (7.03.2021)
+## Slot Stats (21.03.2021)
 
 Number slots values (in any type of slot) per domain:
 | domain | en | es | pl |
