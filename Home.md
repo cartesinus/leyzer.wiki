@@ -16,7 +16,7 @@ Number of patterns per domain:
 | phone | 51 | 37 | 174 |
 | slack | 170 | 59 | 369 |
 | speaker | 122 | 72 | 42 |
-| spotify | 574 | 579 | 825 |
+| spotify | 574 | 1006 | 825 |
 | translate | 456 | 97 | 452 |
 | twitter | 61 | 113 | 120 |
 | weather | 97 | 53 | 121 |
@@ -24,7 +24,7 @@ Number of patterns per domain:
 | wikipedia | 542 | 150 | 162 |
 | yelp | 200 | 95 | 326 |
 | youtube | 124 | 146 | 666 |
-| _sum_ | _4212_ | _4084_ | _9588_ |
+| _sum_ | _4212_ | _4511_ | _9588_ |
 
 ## Slot Stats (7.03.2021)
 
@@ -43,7 +43,7 @@ Number slots values (in any type of slot) per domain:
 | phone | 415 | 1603 | 1022 |
 | slack | 1060 | 2252 | 616 |
 | speaker | 10 | 23 | 12 |
-| spotify | 908 | 912 | 1069 |
+| spotify | 15924 | 15977 | 16000 |
 | translate | 1543 | 3029 | 1543 |
 | twitter | 1377 | 1282 | 274 |
 | weather | 1022 | 559 | 130 |
@@ -51,4 +51,4 @@ Number slots values (in any type of slot) per domain:
 | wikipedia | 361 | 149 | 361 |
 | yelp | 556 | 610 | 27 |
 | youtube | 466 | 1355 | 1163 |
-| _sum_ | 13661| 20461| 11810 |
+| _sum_ | 28677| 35526| 26741 |
